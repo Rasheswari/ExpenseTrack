@@ -15,7 +15,7 @@ void main() {
       darkTheme: ThemeData.dark().copyWith(
         useMaterial3: true,
         colorScheme: kDarkcolorScheme,
-        cardTheme: const CardTheme().copyWith(
+        cardTheme: const CardThemeData().copyWith(
         color:kDarkcolorScheme.secondaryContainer,
         margin:const EdgeInsets.all(16),
 
@@ -35,7 +35,7 @@ void main() {
         foregroundColor: kcolorScheme.primaryContainer,
         backgroundColor: kcolorScheme.onPrimaryContainer,
        ),
-       cardTheme: const CardTheme().copyWith(
+       cardTheme: const CardThemeData().copyWith(
         color:kcolorScheme.secondaryContainer,
         margin:const EdgeInsets.all(16),
        ),
